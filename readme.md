@@ -13,12 +13,19 @@
 ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
 
 ## Description:
-La base de donnée est mySql, les tables sont disponibles dans le dossier back/sql_tables<br>
-Le server est en nodeJs, utilisant express.<br>
-Le front utilise le js pour créer une single page application (SPA).<br>
-Il est réalisé en POO SOLID avec une architecture models/views/controllers (MVC)
-La connexion est sécurisée avec token/bcrypt et cokkies http-only.<br>
-Il y a une partie tableau de bord, une partie agenda et une partie flash cards<br>
+Backend : Node.js avec Express<br>
+
+Frontend : SPA en JavaScript, développée en POO selon les principes SOLID avec une architecture MVC (models/views/controllers)<br>
+
+Authentification : sécurisée avec token, bcrypt et cookies http-only<br>
+
+Fonctionnalités :<br>
+
+Tableau de bord<br>
+
+Agenda<br>
+
+Flashcards<br>
 
 ## Variables d'environnement:
 > Créer un fichier .env dans le directory à la racine.<br>
