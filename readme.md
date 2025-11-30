@@ -30,7 +30,7 @@ Il y a une partie tableau de bord, une partie agenda et une partie flash cards<b
 > _HOST="localhost"<br>
 > _USER="root"<br>
 > _PASSWORD=""<br>
-> _DATABASE="ecorcerie"<br>
+> _DATABASE="whatEver"<br>
 > _SECRET_KEY="shiufé#zerezezrZREZh5fgh746d8fgh4d6f854h6f5dghfghfhdfgUGJHUKGhk5lhjk7"<br>
 > MAGIC_WORD="s4g8548g4fd6hg478fj85g4hj3584f4sdf65s4fsdf@fsdfsd4f57sdf4sgb3j5b7fj435g4jk85b@@@4583k45h834jk5382j4j573i4ghjkv23fg54kb53gffh532k4vg532k4f235g4k532g4k5g2f3jh1"<br>
 > NODE_ENV="production"<br>
