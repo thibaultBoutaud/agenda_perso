@@ -1,0 +1,635 @@
+/*404 */
+.englandMap404Container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.englendMap404 {
+    width: 200px;
+}
+
+.vocabulary {
+    display: flex;
+}
+
+.vocabulary__content {}
+
+/* .display-vocabulary,
+.select-vocabulary {
+    background-image: url("/public/assets/images/bg/blue-degrade.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 15px;
+} */
+
+.select-vocabulary .vocabulary-keys {
+    display: flex;
+}
+
+.select-vocabulary ul {
+    list-style-type: none;
+}
+
+.select-vocabulary ul li {
+    display: flex;
+    align-items: center;
+    background-color: rgb(20, 21, 21);
+    /* border: 1px solid rgba(255, 255, 255, .3); */
+    padding: 15px;
+    font-size: 15px;
+    margin: 6px;
+}
+
+.vocabulary-check {
+    border: 1px solid rgba(255, 255, 255, .1);
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+}
+
+.vocabulary-rate {
+    display: flex;
+    align-items: center;
+}
+
+.vocabulary-rate i {
+    margin-right: 5px;
+}
+
+
+.select-vocabulary ul li .vocabulary-avatar {
+    width: 50px;
+    height: 50px;
+}
+
+.vocabulary-keys {
+    padding: 15px;
+    margin: 6px;
+    background-color: rgb(47, 47, 47);
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.vocabulary-keys p:nth-child(1) {
+    width: 52px;
+}
+
+.vocabulary-keys p:nth-child(2) {
+    width: 105px;
+}
+
+.vocabulary-keys p:nth-child(3) {
+    width: 166px;
+}
+
+.vocabulary-keys p:nth-child(4) {
+    width: 245px;
+}
+
+.vocabulary-keys p:nth-child(5) {
+    width: 105px;
+}
+
+.select-vocabulary ul li>div {
+    display: flex;
+    justify-content: flex-start;
+}
+
+.select-vocabulary ul li>div:nth-child(1) {
+    width: 52px;
+}
+
+.select-vocabulary ul li>div:nth-child(2) {
+    width: 105px;
+}
+
+.select-vocabulary ul li>div:nth-child(3) {
+    width: 166px;
+}
+
+.select-vocabulary ul li>div:nth-child(4) {
+    width: 245px;
+}
+
+.select-vocabulary ul li>div:nth-child(5) {
+    width: 105px;
+}
+
+.vocabulary__content {
+    display: flex;
+    width: 50%;
+    max-width: 885px;
+    flex-direction: column;
+}
+
+.vocabulary__content__left {
+    width: 100%;
+}
+
+.select-vocabulary__content__right {
+    width: 100%;
+}
+
+.vocabulary__content__right {
+    width: 50%;
+}
+
+.vocabulary__content__right__body p {
+    margin: 15px 0px 5px 0px;
+    border-bottom: 1px solid rgba(255, 255, 255, .3);
+    padding: 0px 0px 15px 0px;
+}
+
+.vocabulary__content__right__header {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+    margin: 8px;
+    background-color: rgb(47, 47, 47);
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.vocabulary__tags {
+    padding: 0px 0px 15px 0px;
+}
+
+.vocabulary__tags button {
+    margin-top: 15px;
+}
+
+.vocabulary__families button {
+}
+
+/* Cercle de progression */
+.progress-circle .circle {
+    position: relative;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    /* background: conic-gradient(#3498db 0 68%, #e0e0e0 68%); */
+}
+
+.progress-circle .inside-circle {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background: rgb(29, 29, 31);
+    display: grid;
+    place-items: center;
+    font-weight: 700;
+    color: white;
+    box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.08);
+    font-size: 12px;
+}
+
+.vocabulary__content__left__body__left {
+    display: flex;
+    width: 100%;
+    background-color: #110d0d;
+    margin-bottom: 9px;
+}
+
+.vocabulary__content__left__body__left p {
+    margin: 0;
+    font-weight: 600;
+    margin-left: 20px;
+    font-weight: 500;
+}
+
+.vocabulary__content__left__body__left__wordsLearnt {
+    padding: 15px;
+    border: 1px solid rgba(255, 255, 255, .3);
+    background-color: rgb(0, 95, 242);
+}
+
+.vocabulary__content__left__body__left__wordsLearnt p:nth-child(1) {
+    font-size: 31px;
+}
+
+.vocabulary__content__left__body__left__progress {
+    padding: 15px;
+}
+
+.vocabulary__content__left__header p {
+    text-transform: capitalize;
+    border-bottom: 2px solid rgb(0, 95, 242);
+    font-size: 20px;
+    display: inline-block;
+    padding: 5px;
+    margin: 20px 0px;
+}
+
+/* fiche  */
+.vocabulary__content__left__body__right img {
+    width: 40px;
+    height: 40px;
+}
+
+.vocFiche__top p {
+    margin-left: 5px;
+}
+
+.vocabulary__content__left__body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.vocabulary__content__left__body__right {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    width: 100%;
+}
+
+.vocFiche__top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.vocFiche__bottom {
+    display: flex;
+    align-items: center;
+}
+
+.vocFiche__top>div {
+    display: flex;
+    align-items: center;
+}
+
+.vocFiche {
+    background-color: rgb(20, 21, 21);
+    padding: 15px;
+    margin: 1px;
+    width: 600px;
+    cursor: pointer;
+}
+
+.vocabulary__content__left__body__left__progress {
+    display: flex;
+    align-items: center;
+}
+
+/* progress bar rectangle */
+.progress-bar {
+    width: 90%;
+    height: 7px;
+    border: 1px solid black;
+    overflow: hidden;
+    border-radius: 10px;
+    background-color: rgb(52, 53, 53);
+    margin: 15px 10px;
+}
+
+.rectangle {
+    width: 47%;
+    height: 100%;
+    border-radius: 10px;
+    background-color: rgb(0, 95, 242);
+}
+
+/* display flash card */
+
+/* header */
+
+.category__header {
+    display: flex;
+    align-items: center;
+}
+
+.category__header__left {
+    display: flex;
+    align-items: center;
+}
+
+.category__header__left img {
+    width: 100px;
+    height: 100px;
+}
+
+.category__header__left p {
+    text-transform: capitalize;
+}
+
+/* body */
+.category__body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 180px;
+    /* padding: 71px 174px; */
+    /* width: fit-content; */
+    margin: auto;
+    cursor: pointer;
+    background-color: rgb(20, 21, 21);
+    display: flex;
+    flex-direction: column;
+    border-radius: 15px;
+}
+
+
+
+.flashCard__title {
+    margin-bottom: 25px;
+    font-size: 24px;
+}
+
+.flashCard__traduction {
+    font-size: 22px;
+}
+
+/* footer */
+
+.category__footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.category__footer .category__footer__msg {
+    margin: 40px 0px;
+}
+
+.category__footer__buttons button {
+    margin: 0px 10px;
+    padding: 5px 15px;
+}
+
+
+/* modal */
+#form-family,
+#form-category {
+    display: flex;
+    flex-direction: column;
+}
+
+.familyLink,
+.categoryLink {
+    cursor: pointer;
+}
+
+.unvisible {
+    visibility: hidden;
+}
+
+.modalViewContainer__body__family__keys,
+.modalViewContainer__body__family__values {
+    display: flex;
+}
+
+
+#fieldset-family,
+#fieldset-category {
+    display: flex;
+    flex-direction: column;
+    border: none;
+}
+
+.modalViewContainer input,
+.modalViewContainer select {
+    background-color: rgb(30, 33, 36);
+    border: 1px solid rgb(46, 49, 54);
+    height: 40px;
+    border-radius: 5px;
+    color: white;
+    padding: 5px;
+    padding-left: 10px;
+    width: 327px;
+}
+
+.modalViewContainer input[type="file"] {
+    margin: 15px 0px;
+}
+
+.vocabulary-add-container form>div {
+    display: flex;
+    flex-direction: column;
+}
+
+.vocabularyAddModal__family fieldset {
+    margin: 20px 0px;
+}
+
+.vocabularyAddModal label {
+    margin: 7px 0px;
+}
+
+.familyLink,
+.categoryLink {
+    width: fit-content;
+    color: rgb(134, 205, 254);
+    margin: 5px 0px;
+    font-size: 14px;
+}
+
+#fieldset-family label,
+#fieldset-category label {
+    margin: 10px 0px;
+}
+
+#vocabularyAddModal button[type='submit'] {
+    padding: 9px;
+    border: none;
+    background-color: rgb(4, 74, 183);
+    border-radius: 3px;
+    color: snow;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    margin: 16px 0px;
+}
+
+.btn-container button {
+    padding: 9px;
+    border: none;
+    border-radius: 3px;
+    color: snow;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    margin: 15px 10px 0px 0px
+}
+
+.btn-container button:nth-child(1) {
+    background-color: rgb(4, 74, 183);
+}
+
+.btn-container button:nth-child(2) {
+    background-color: rgb(14, 201, 138);
+}
+
+
+html body .btn-container {
+    display: flex;
+    flex-direction: row;
+}
+
+.vocabulary-add-container form>div label {
+    margin: 10px 0px;
+}
+
+/* tableau family - category - length */
+.modalViewContainer__body__family__keys,
+.modalViewContainer__body__family__values {
+    display: flex;
+}
+
+.modalViewContainer__body__family__keys {
+    background-color: black;
+    padding: 15px;
+    border-left: 1px solid rgba(255, 255, 255, .3);
+    border-right: 1px solid rgba(255, 255, 255, .3);
+    border-top: 1px solid rgba(255, 255, 255, .3);
+}
+
+.modalViewContainer__body__family__values {
+    padding: 15px;
+    border-left: 1px solid rgba(255, 255, 255, .3);
+    border-right: 1px solid rgba(255, 255, 255, .3);
+    border-bottom: 1px solid rgba(255, 255, 255, .3);
+    margin-bottom: 25px;
+}
+
+.modalViewContainer__body__family__keys p:nth-child(1) {
+    width: 300px;
+}
+
+.modalViewContainer__body__family__keys p:nth-child(2) {
+    width: 300px;
+}
+
+.modalViewContainer__body__family__keys p:nth-child(3) {
+    width: 20px;
+}
+
+.modalViewContainer__body__family__values p:nth-child(1) {
+    width: 300px;
+}
+
+.modalViewContainer__body__family__values p:nth-child(2) {
+    width: 300px;
+}
+
+.modalViewContainer__body__family__values p:nth-child(3) {
+    width: 20px;
+}
+
+/* update vocabulary */
+.vocabulary__content__updateArray__container {
+    display: flex;
+    flex-direction: column;
+}
+
+.vocabulary__content__updateArray__container__header {
+    display: flex;
+    background-color: black;
+    padding: 15px;
+    border-left: 1px solid rgba(255, 255, 255, .3);
+    border-right: 1px solid rgba(255, 255, 255, .3);
+    border-top: 1px solid rgba(255, 255, 255, .3);
+}
+
+.vocabulary__content__updateArray__container__header p:nth-child(1) {
+    width: 35%;
+}
+
+.vocabulary__content__updateArray__container__header p:nth-child(2) {
+    width: 35%;
+}
+
+.vocabulary__content__updateArray__container__header p:nth-child(3) {
+    width: 30%;
+}
+
+.vocabulary__content__updateArray__container__body__vocLine {
+    display: flex;
+    padding: 10px;
+    border: 1px solid rgba(255, 255, 255, .3);
+}
+
+.vocabulary__content__updateArray__container__body__vocLine p:nth-child(1) {
+    width: 35%;
+    display: flex;
+    align-items: center;
+}
+
+.vocabulary__content__updateArray__container__body__vocLine p:nth-child(2) {
+    width: 35%;
+    display: flex;
+    align-items: center;
+}
+
+.vocabulary__content__updateArray__container__body__vocLine p:nth-child(3) {
+    width: 30%;
+    display: flex;
+    align-items: center;
+}
+
+#vocabularyUpdateModal fieldset {
+    display: flex;
+    flex-direction: column;
+    border: none;
+}
+
+#vocabularyUpdateModal fieldset label {
+    margin: 10px 0px;
+}
+
+#vocabularyUpdateModal fieldset select {
+    background-color: rgb(30, 33, 36);
+    border: 1px solid rgb(46, 49, 54);
+    height: 40px;
+    border-radius: 5px;
+    color: white;
+    padding: 5px;
+    padding-left: 5px;
+    padding-left: 10px;
+    width: 327px;
+}
+
+#vocabularyUpdateModal button[type="submit"] {
+    padding: 9px;
+    border: none;
+    background-color: rgb(4, 74, 183);
+    border-radius: 3px;
+    color: snow;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    margin: 16px 0px;
+}
+
+.btn-delete-vocabulary-line {
+    background-color: rgb(201, 14, 14);
+    padding: 8px;
+    border: none;
+    border-radius: 3px;
+    color: snow;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.deleteFamilyOrCategoryButtons button {
+    padding: 9px;
+    border: none;
+    background-color: rgb(201, 14, 14);
+    border-radius: 3px;
+    color: snow;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    margin: 16px 0px;
+}
+
+.category__header__left>p{
+    margin-left: 5px;
+}
