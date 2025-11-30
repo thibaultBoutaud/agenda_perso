@@ -22,9 +22,6 @@ Il y a une partie tableau de bord, une partie agenda et une partie flash cards<b
 
 ## Variables d'environnement:
 > Créer un fichier .env dans le directory à la racine.<br>
-> PORT = 2000<br>
-> IDENTIFIANTS= MDB_USER:MDB_PASSWORD<br>
-> SECRET_KEY = "ADD_A_SECRET_KEY" <br>
 
 > PORT="2000"<br>
 > _HOST="localhost"<br>
