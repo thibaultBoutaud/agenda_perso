@@ -26,7 +26,7 @@ module.exports = async (req, res, next) => {
             httpOnly: true,
             secure: true,
             sameSite: 'None',
-            path: '/' // supprimer le cookie pour TOUS les chemins
+            path: '/' 
         });
 
         // modification de la table user pour indiquer déconnecté
